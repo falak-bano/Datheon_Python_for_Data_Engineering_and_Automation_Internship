@@ -9,6 +9,17 @@ Python for Data Engineering & Automation Internship (Datheon, 4 weeks).
 | 1 | Autonomous Web Scraper & Data Extractor | Done |
 | 2 | Automated Data Cleaning & Schema Transformation | Done |
 
+## Database Loader
+
+Loads the cleaned data into SQLite with primary keys, upserts and a single transaction. Run it again and no duplicate rows are created.
+
+```bash
+python load_database.py
+python verify_database.py
+```
+
+- Database: `superstore.db`
+
 ## Installation
 
 ```bash
