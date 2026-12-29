@@ -12,7 +12,7 @@ Python for Data Engineering & Automation Internship (Datheon, 4 weeks).
 ## Installation
 
 ```bash
-pip install -r requirements.txt
+pip install pandas requests beautifulsoup4
 ```
 
 ## Task 1: Web Scraper
